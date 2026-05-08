@@ -11,6 +11,10 @@ Expected filenames (referenced in index.html):
   vehicle-3.jpg      Vehicle photo 3 (side / driver door)
   vehicle-4.jpg      Vehicle photo 4 (interior or damage)
 
+  company.jpg        Company image in "Show Pass"
+  driver.jpg         Driver profile picture in "Show Pass"
+  truck.jog          Tow truck picture in "Show Pass"
+
   - You can upload 1 to 4 vehicle photos, any combination is fine.
   - Missing files will fall back to a neutral placeholder.
   - Recommended size: 1600x900 (16:9). JPG or PNG both work.
